@@ -34,7 +34,7 @@ This analysis was designed to answer the following key questions:
 
 ## 🛠️ Tools & Techniques
 
-| Category | Details |
+| Category | Details |    
 |---|---|
 | **Database** | MySQL |
 | **Core Techniques** | Joins, Aggregate Functions, Window Functions, Subqueries, `EXISTS`, CTEs, Date Functions |
@@ -55,5 +55,3 @@ This analysis was designed to answer the following key questions:
 This project showcases the practical application of advanced SQL techniques — joins, window functions, CTEs, and subqueries — to transform raw retail data into strategic, decision-ready insights. The findings offer a solid foundation for optimizing store operations, sales strategy, and inventory planning.
 
 ---
-
-🔗 **GitHub:** *(add repository link here)*
