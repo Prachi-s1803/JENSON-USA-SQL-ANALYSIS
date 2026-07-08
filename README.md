@@ -8,7 +8,7 @@ This project delivers an in-depth, SQL-driven analysis of Jensen's retail datase
 
 ## 📁 Dataset
 
-- **Source:** [Jensen SQL Dataset]
+- **Source:** Jensen SQL Dataset
 - **Structure:** A relational database comprising multiple interconnected tables — `customers`, `orders`, `order_items`, `categories`, `products`, `staff`, `brands`, `stocks`, and `stores` — reflecting a realistic retail business schema.
 
 ---
